@@ -1,10 +1,10 @@
 # US Healthcare Jobs
 
-Open healthcare roles at US employers: 536 healthcare roles at 71 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=healthcare).** Last updated 2026-12-23.
+Open healthcare roles at US employers: 528 healthcare roles at 70 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=healthcare).** Last updated 2026-12-23.
 
-**Showing the 500 newest of 536.** All 536 are in [the JSON](https://warmada.com/lists/healthcare.json). Browse the newest on [warmada.com/jobs/healthcare](https://warmada.com/jobs/healthcare?utm_source=github&utm_medium=list&utm_campaign=healthcare).
+**Showing the 500 newest of 528.** All 528 are in [the JSON](https://warmada.com/lists/healthcare.json). Browse the newest on [warmada.com/jobs/healthcare](https://warmada.com/jobs/healthcare?utm_source=github&utm_medium=list&utm_campaign=healthcare).
 
-**By city:** New York (32) · San Francisco (3) · Seattle (3) · Boston (1) · Chicago (1) · Los Angeles (1) · Denver (2) · Atlanta (2) · Dallas (3) · Houston (3) · Miami (1) · San Diego (1) · Remote (24) · Elsewhere in the US (459)
+**By city:** New York (32) · San Francisco (3) · Seattle (2) · Boston (1) · Chicago (1) · Los Angeles (1) · Denver (2) · Atlanta (2) · Dallas (3) · Houston (3) · Miami (1) · San Diego (1) · Remote (24) · Elsewhere in the US (452)
 
 **How it is built.** Warmada reads public company job boards such as Greenhouse, Ashby, Lever, Workday, Eightfold, Recruitee, Gem, Breezy, Teamtailor and Rippling every day and keeps the postings that name a US location. A role is on this list when keywords in its title match healthcare, so one can land on the wrong list. A role in several cities is listed once, under the first of them. Nobody sorts this list by hand. Apply on the employer's own site; "Find the hiring manager" opens the posting on Warmada, which suggests who is likely hiring for it.
 
@@ -55,7 +55,7 @@ A bad listing? Email hello@warmada.com with the link.
 | [Upward Health](https://warmada.com/companies/upward-health?utm_source=github&utm_medium=list&utm_campaign=healthcare) | Nurse Care Manager (Temporary Full Time Role) | San Francisco, California | Dec 11 | [Apply](https://upwardhealth.com/jobs/apply/?gh_jid=4549113009) · [Find the hiring manager](https://warmada.com/job/upward-health-nurse-care-manager-temporary-full-time-role-a78bd25c-3698-4011-a570-1bda65cd8e28?utm_source=github&utm_medium=list&utm_campaign=healthcare) |
 | [Onos Health](https://warmada.com/companies/onos-health?utm_source=github&utm_medium=list&utm_campaign=healthcare) | Clinical Director | San Francisco, California, United States | Dec 10 | [Apply](https://jobs.ashbyhq.com/onoshealth/20bf0d4f-56bf-49c5-95e5-211e65db8b05) · [Find the hiring manager](https://warmada.com/job/onos-health-clinical-director-cdb41ddf-a294-4a19-a955-b507daefdb60?utm_source=github&utm_medium=list&utm_campaign=healthcare) |
 
-## Seattle (2 of 3)
+## Seattle (2)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
@@ -148,7 +148,7 @@ A bad listing? Email hello@warmada.com with the link.
 | [Allara](https://warmada.com/companies/allara?utm_source=github&utm_medium=list&utm_campaign=healthcare) | Remote Collaborating Physician (1099 Contract) | Texas, United States | Dec 10 | [Apply](https://jobs.ashbyhq.com/allarahealth/cc730f9f-bde1-4422-859a-a0cacdb43357) · [Find the hiring manager](https://warmada.com/job/allara-remote-collaborating-physician-1099-contract-dd70fa45-930d-4ef5-9a64-18992efb9fcf?utm_source=github&utm_medium=list&utm_campaign=healthcare) |
 | [Allara](https://warmada.com/companies/allara?utm_source=github&utm_medium=list&utm_campaign=healthcare) | Remote Collaborating Physician (1099) | California, United States | Dec 10 | [Apply](https://jobs.ashbyhq.com/allarahealth/f4efba71-4891-48be-a56a-83c4844cefa4) · [Find the hiring manager](https://warmada.com/job/allara-remote-collaborating-physician-1099-efd6d830-82b3-4809-9052-e16fa1faa94a?utm_source=github&utm_medium=list&utm_campaign=healthcare) |
 
-## Elsewhere in the US (427 of 459)
+## Elsewhere in the US (427 of 452)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
