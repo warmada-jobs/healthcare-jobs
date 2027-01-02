@@ -1,16 +1,16 @@
 # US Healthcare Jobs
 
-Open healthcare roles at US employers: 1,211 healthcare roles at 61 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=healthcare).** Last updated 2027-01-01.
+Open healthcare roles at US employers: 1,169 healthcare roles at 55 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=healthcare).** Last updated 2027-01-02.
 
-**Showing the 500 newest of 1,211.** All 1,211 are in [the JSON](https://warmada.com/lists/healthcare.json). Browse the newest on [warmada.com/jobs/healthcare](https://warmada.com/jobs/healthcare?utm_source=github&utm_medium=list&utm_campaign=healthcare).
+**Showing the 500 newest of 1,169.** All 1,169 are in [the JSON](https://warmada.com/lists/healthcare.json). Browse the newest on [warmada.com/jobs/healthcare](https://warmada.com/jobs/healthcare?utm_source=github&utm_medium=list&utm_campaign=healthcare).
 
-**By city:** New York (25) · San Francisco (6) · Seattle (4) · Boston (4) · Austin (2) · Chicago (6) · Los Angeles (3) · Denver (8) · Washington, DC (3) · Atlanta (8) · Dallas (4) · Houston (6) · Miami (6) · Philadelphia (3) · San Diego (4) · Remote (272) · Elsewhere in the US (847)
+**By city:** New York (20) · San Francisco (6) · Seattle (4) · Boston (4) · Austin (2) · Chicago (5) · Los Angeles (3) · Denver (7) · Washington, DC (3) · Atlanta (8) · Dallas (4) · Houston (6) · Miami (6) · Philadelphia (3) · San Diego (4) · Remote (273) · Elsewhere in the US (811)
 
 **How it is built.** Warmada reads public company job boards such as Greenhouse, Ashby, Lever, Workday, SuccessFactors, Recruitee, Gem, Breezy, Teamtailor and Rippling every day and keeps the postings that name a US location. A role is on this list when keywords in its title match healthcare, so one can land on the wrong list. A posting that names several cities is listed under the first of them. Nobody sorts this list by hand. Apply on the employer's own site; "Find the hiring manager" opens the posting on Warmada, which suggests who is likely hiring for it.
 
 A bad listing? Email hello@warmada.com with the link.
 
-## New York (8 of 25)
+## New York (8 of 20)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
@@ -56,7 +56,7 @@ A bad listing? Email hello@warmada.com with the link.
 | [Nabi](https://warmada.com/companies/nabi?utm_source=github&utm_medium=list&utm_campaign=healthcare) | Part-Time Registered Dietitian | Austin, TX | Dec 30 | [Apply](https://jobs.ashbyhq.com/nabihealth/a8072e7e-1fe1-40d7-8a81-830cb070a17f) · [Find the hiring manager](https://warmada.com/job/nabi-part-time-registered-dietitian-5abfa9dd-2dab-4790-ba0b-2294ab718074?utm_source=github&utm_medium=list&utm_campaign=healthcare) |
 | [Nabi](https://warmada.com/companies/nabi?utm_source=github&utm_medium=list&utm_campaign=healthcare) | Registered Dietitian | Austin, TX | Dec 30 | [Apply](https://jobs.ashbyhq.com/nabihealth/82b518b2-f63a-482b-91f5-5567d72b003a) · [Find the hiring manager](https://warmada.com/job/nabi-registered-dietitian-a0ee2a8f-6362-4ea4-859f-b546f85d6faa?utm_source=github&utm_medium=list&utm_campaign=healthcare) |
 
-## Chicago (1 of 6)
+## Chicago (1 of 5)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
@@ -68,7 +68,7 @@ A bad listing? Email hello@warmada.com with the link.
 | --- | --- | --- | --- | --- |
 | [Nabi](https://warmada.com/companies/nabi?utm_source=github&utm_medium=list&utm_campaign=healthcare) | Part-Time Registered Dietitian | Los Angeles, CA | Dec 30 | [Apply](https://jobs.ashbyhq.com/nabihealth/1a8b3f88-6d16-4a15-a962-2a8d37757bb7) · [Find the hiring manager](https://warmada.com/job/nabi-part-time-registered-dietitian-2890dbbb-d612-46b2-be3d-338364036d6b?utm_source=github&utm_medium=list&utm_campaign=healthcare) |
 
-## Denver (3 of 8)
+## Denver (3 of 7)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
@@ -125,7 +125,7 @@ A bad listing? Email hello@warmada.com with the link.
 | [Nabi](https://warmada.com/companies/nabi?utm_source=github&utm_medium=list&utm_campaign=healthcare) | Part-Time Registered Dietitian | San Diego, CA | Dec 30 | [Apply](https://jobs.ashbyhq.com/nabihealth/663f40bb-8227-480f-bc8c-1bce4fa902b9) · [Find the hiring manager](https://warmada.com/job/nabi-part-time-registered-dietitian-f2bd8e6b-a109-4aac-9bfd-241bb58c4ff6?utm_source=github&utm_medium=list&utm_campaign=healthcare) |
 | [Nabi](https://warmada.com/companies/nabi?utm_source=github&utm_medium=list&utm_campaign=healthcare) | Registered Dietitian | San Diego, CA | Dec 30 | [Apply](https://jobs.ashbyhq.com/nabihealth/f0a51a84-4aa4-414c-b0b4-32c99b559130) · [Find the hiring manager](https://warmada.com/job/nabi-registered-dietitian-0a892e03-dc0e-46cd-b9f3-1bb1089b3a2d?utm_source=github&utm_medium=list&utm_campaign=healthcare) |
 
-## Remote (150 of 272)
+## Remote (150 of 273)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
@@ -270,6 +270,7 @@ A bad listing? Email hello@warmada.com with the link.
 | [Natera](https://warmada.com/companies/natera?utm_source=github&utm_medium=list&utm_campaign=healthcare) | Sr. Phlebotomist – Kernersville/High Point | US Remote | Dec 30 | [Apply](https://job-boards.greenhouse.io/natera/jobs/6288608004) · [Find the hiring manager](https://warmada.com/job/natera-sr-phlebotomist-kernersville-high-point-ab733fb5-01ed-4657-a3da-93d2a8364703?utm_source=github&utm_medium=list&utm_campaign=healthcare) |
 | [Natera](https://warmada.com/companies/natera?utm_source=github&utm_medium=list&utm_campaign=healthcare) | Sr Phlebotomist - Moline, IL | US Remote | Dec 30 | [Apply](https://job-boards.greenhouse.io/natera/jobs/6303712004) · [Find the hiring manager](https://warmada.com/job/natera-sr-phlebotomist-moline-il-2c8d5188-a1d4-4f9c-a300-feaeaabb92fc?utm_source=github&utm_medium=list&utm_campaign=healthcare) |
 | [Allara](https://warmada.com/companies/allara?utm_source=github&utm_medium=list&utm_campaign=healthcare) | Remote Collaborating Physician, IM/FM (1099) | California, United States | Dec 30 | [Apply](https://jobs.ashbyhq.com/allarahealth/b50cd7e6-86b7-4db7-84d1-50823d0baf8d) · [Find the hiring manager](https://warmada.com/job/allara-remote-collaborating-physician-1099-59b59e91-f884-4948-8d99-aacd210d1e5f?utm_source=github&utm_medium=list&utm_campaign=healthcare) |
+| Steadfast Health | Group Therapist – Flexible Schedule | US - Remote | Dec 30 | [Apply](https://job-boards.greenhouse.io/steadfasthealth/jobs/5521831008) · [Find the hiring manager](https://warmada.com/job/steadfast-health-group-therapist-flexible-schedule-53d508d0-5e95-46e9-8682-a7d163a3b628?utm_source=github&utm_medium=list&utm_campaign=healthcare) |
 | [Sailor Health](https://warmada.com/companies/sailor-health?utm_source=github&utm_medium=list&utm_campaign=healthcare) | Remote Mental Health Therapist – Older Adults (LCSW, LMFT, LPCMH) | Delaware, United States | Dec 30 | [Apply](https://jobs.ashbyhq.com/sailorhealth/63858efb-9360-418e-bdef-5658fa88ecdf) · [Find the hiring manager](https://warmada.com/job/sailor-health-remote-mental-health-therapist-older-adults-lcsw-lmft-lpcmh-0f6e79a4-6a45-42a4-870a-773c2d059997?utm_source=github&utm_medium=list&utm_campaign=healthcare) |
 | [Sailor Health](https://warmada.com/companies/sailor-health?utm_source=github&utm_medium=list&utm_campaign=healthcare) | Remote Mental Health Therapist – Older Adults (LCSW, LMFT, LPC) | Connecticut, United States | Dec 30 | [Apply](https://jobs.ashbyhq.com/sailorhealth/0c9f7a8a-23b3-4764-9ebc-9671ac4b922b) · [Find the hiring manager](https://warmada.com/job/sailor-health-remote-mental-health-therapist-older-adults-lcsw-lmft-lpc-d6d77b64-36bc-413b-90fe-67603f90fd23?utm_source=github&utm_medium=list&utm_campaign=healthcare) |
 | [Sailor Health](https://warmada.com/companies/sailor-health?utm_source=github&utm_medium=list&utm_campaign=healthcare) | Remote Mental Health Therapist – Older Adults (LCSW, LMFT, LPC) | Colorado, United States | Dec 30 | [Apply](https://jobs.ashbyhq.com/sailorhealth/a8723864-1694-4aef-864b-695458d71671) · [Find the hiring manager](https://warmada.com/job/sailor-health-remote-mental-health-therapist-older-adults-lcsw-lmft-lpc-9dd4a7e2-7126-4d6e-a0c4-5fe8b08f8059?utm_source=github&utm_medium=list&utm_campaign=healthcare) |
@@ -278,12 +279,12 @@ A bad listing? Email hello@warmada.com with the link.
 | [Sailor Health](https://warmada.com/companies/sailor-health?utm_source=github&utm_medium=list&utm_campaign=healthcare) | Remote Mental Health Therapist – Older Adults (LCSW, LMFT, LPC) | Alaska, United States | Dec 30 | [Apply](https://jobs.ashbyhq.com/sailorhealth/e92205f5-4d4e-4487-9fe7-6414f4d33156) · [Find the hiring manager](https://warmada.com/job/sailor-health-remote-mental-health-therapist-older-adults-lcsw-lmft-lpc-97dd3ecb-6f3a-445f-8c06-87dffe77a12b?utm_source=github&utm_medium=list&utm_campaign=healthcare) |
 | [Sailor Health](https://warmada.com/companies/sailor-health?utm_source=github&utm_medium=list&utm_campaign=healthcare) | Remote Mental Health Therapist – Older Adults (LICSW, LMFT, LPC) | Alabama, United States | Dec 30 | [Apply](https://jobs.ashbyhq.com/sailorhealth/e68d1c3c-2d9d-4c14-bb1b-5565bb442e8f) · [Find the hiring manager](https://warmada.com/job/sailor-health-remote-mental-health-therapist-older-adults-licsw-lmft-lpc-9cba4854-31e8-495d-bd41-98699070684b?utm_source=github&utm_medium=list&utm_campaign=healthcare) |
 | [Brave Health](https://warmada.com/companies/brave-health?utm_source=github&utm_medium=list&utm_campaign=healthcare) | Licensed Clinical Social Worker (LCSW) - Remote | New York State, United States | Dec 30 | [Apply](https://jobs.ashbyhq.com/bravehealth/6ebc2d28-a75d-4195-b8cc-53b8c0d00331) · [Find the hiring manager](https://warmada.com/job/brave-health-licensed-clinical-social-worker-lcsw-remote-55b7344c-5a54-452b-a89c-50455cf23a33?utm_source=github&utm_medium=list&utm_campaign=healthcare) |
-| [Sailor Health](https://warmada.com/companies/sailor-health?utm_source=github&utm_medium=list&utm_campaign=healthcare) | Remote Clinical Psychologist – Older Adults (PhD, PsyD) | California, United States | Dec 30 | [Apply](https://jobs.ashbyhq.com/sailorhealth/75faed76-1e78-4164-ae60-c683f0c7a44f) · [Find the hiring manager](https://warmada.com/job/sailor-health-remote-clinical-psychologist-older-adults-phd-psyd-53beabc6-3d62-4705-93b1-018546268765?utm_source=github&utm_medium=list&utm_campaign=healthcare) |
 
-## Elsewhere in the US (310 of 847)
+## Elsewhere in the US (310 of 811)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
+| [Surgery Partners](https://warmada.com/companies/surgery-partners?utm_source=github&utm_medium=list&utm_campaign=healthcare) | Nurse Practitioner (NP) / Physician Assistant–Certified (PA-C) – Lebanon Pain Relief | Lebanon, Pennsylvania, United States | Jan 1 | [Apply](https://job-boards.greenhouse.io/surgerypartners/jobs/4573973009) · [Find the hiring manager](https://warmada.com/job/surgery-partners-nurse-practitioner-np-physician-assistant-certified-pa-c-lebano-5d43711c-985e-4707-994a-d317e8788298?utm_source=github&utm_medium=list&utm_campaign=healthcare) |
 | [St. Jude Children's Research Hospital](https://warmada.com/companies/st-jude-children-s-research-hospital?utm_source=github&utm_medium=list&utm_campaign=healthcare) | Graduate Nurse | Memphis, TN | Jan 1 | [Apply](https://stjude.wd1.myworkdayjobs.com/stjude/job/Memphis-TN/Graduate-Nurse_JR8249-1) · [Find the hiring manager](https://warmada.com/job/st-jude-children-s-research-hospital-graduate-nurse-fd7e3ddc-2722-4cee-aa3d-09c43a308eec?utm_source=github&utm_medium=list&utm_campaign=healthcare) |
 | [Memorial Sloan Kettering Cancer Center](https://warmada.com/companies/memorial-sloan-kettering-cancer-center?utm_source=github&utm_medium=list&utm_campaign=healthcare) | Clinical Research Specialist, Monmouth | Monmouth, NJ | Jan 1 | [Apply](https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/Monmouth-NJ/Clinical-Research-Specialist--Monmouth_104447-1) · [Find the hiring manager](https://warmada.com/job/memorial-sloan-kettering-cancer-center-clinical-research-specialist-monmouth-8f11ef6b-e039-43a1-b560-77cceb9f8865?utm_source=github&utm_medium=list&utm_campaign=healthcare) |
 | [MeBe](https://warmada.com/companies/mebe?utm_source=github&utm_medium=list&utm_campaign=healthcare) | BCBA - $10,000 Sign-on Bonus! | Spring, Texas, USA | Dec 31 | [Apply](https://jobs.ashbyhq.com/mebe/1f5c35b9-9e6b-432d-a767-41fbe7ca1cd6) · [Find the hiring manager](https://warmada.com/job/mebe-bcba-10-000-sign-on-bonus-1b934fcd-a66e-4fa9-af1d-6a2e2af432f8?utm_source=github&utm_medium=list&utm_campaign=healthcare) |
@@ -593,4 +594,3 @@ A bad listing? Email hello@warmada.com with the link.
 | [Upstream Rehabilitation](https://warmada.com/companies/upstream-rehabilitation?utm_source=github&utm_medium=list&utm_campaign=healthcare) | Physical Therapist - Pelvic Health | Nashville, TN | Dec 30 | [Apply](https://yourfuture.urpt.com/job/5340823007/?gh_jid=5340823007) · [Find the hiring manager](https://warmada.com/job/upstream-rehabilitation-physical-therapist-pelvic-health-01f3eaac-8c8c-447f-82a4-00b201126ca7?utm_source=github&utm_medium=list&utm_campaign=healthcare) |
 | [Upstream Rehabilitation](https://warmada.com/companies/upstream-rehabilitation?utm_source=github&utm_medium=list&utm_campaign=healthcare) | Physical Therapist - Ortho Pelvic | Hickory, MD | Dec 30 | [Apply](https://yourfuture.urpt.com/job/5340813007/?gh_jid=5340813007) · [Find the hiring manager](https://warmada.com/job/upstream-rehabilitation-physical-therapist-ortho-pelvic-7140b322-7a83-4e46-9ba0-48e88c97bc49?utm_source=github&utm_medium=list&utm_campaign=healthcare) |
 | [Upstream Rehabilitation](https://warmada.com/companies/upstream-rehabilitation?utm_source=github&utm_medium=list&utm_campaign=healthcare) | Physical Therapist | East Petersburg, PA; Ephrata, PA; Lancaster, PA; Lititz, PA; Strasburg, PA | Dec 30 | [Apply](https://yourfuture.urpt.com/job/5340677007/?gh_jid=5340677007) · [Find the hiring manager](https://warmada.com/job/upstream-rehabilitation-physical-therapist-4219c8ff-80de-4224-b1f1-bc8f47f0c4f1?utm_source=github&utm_medium=list&utm_campaign=healthcare) |
-| [Upstream Rehabilitation](https://warmada.com/companies/upstream-rehabilitation?utm_source=github&utm_medium=list&utm_campaign=healthcare) | Physical Therapist | Atchison, KS | Dec 30 | [Apply](https://yourfuture.urpt.com/job/5340806007/?gh_jid=5340806007) · [Find the hiring manager](https://warmada.com/job/upstream-rehabilitation-physical-therapist-5b736e45-c2a3-4cb3-86a3-acfd5852f340?utm_source=github&utm_medium=list&utm_campaign=healthcare) |
